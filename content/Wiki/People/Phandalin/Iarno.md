@@ -4,8 +4,8 @@ aliases:
   - Iarno Albrek
   - Glassstaff
 created: 2025-05-17T19:59:46.000Z
-modified: 2026-05-02T22:09:58.000Z
-published: 2026-05-02T22:09:58.000Z
+modified: 2026-10-11T22:26:28.008Z
+published: 2026-10-11T22:26:28.008Z
 Connections:
   - "[[Redbrands]]"
   - "[[Lords' Alliance]]"
@@ -21,4 +21,4 @@ Connections:
 
 # Details
 
-A wizard, and his symbol was on the [[Redbrands]] skeletons
+A wizard, and his symbol was on the [[Redbrands]] skeletons. Was sent to [[Phandalin]] to set up a government and instead manipulated things to his advantage.
