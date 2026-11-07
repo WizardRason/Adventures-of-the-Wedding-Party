@@ -10,7 +10,7 @@ Connections:
 
 # Connections
 
-- [[Wiki/People/Phandalin/Gary.md|Gary]]
+- [[Wiki/Creatures/Gary.md|Gary]]
 - [[Wiki/People/Phandalin/Iarno.md|Iarno]]
 
 # Details

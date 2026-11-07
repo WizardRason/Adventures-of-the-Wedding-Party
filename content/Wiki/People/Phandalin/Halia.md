@@ -5,8 +5,8 @@ aliases:
   - The Curator
   - Halia Thornton
 created: 2026-01-11T21:55:42.066Z
-modified: 2026-05-02T22:04:09.000Z
-published: 2026-05-02T22:04:09.000Z
+modified: 2026-11-05T04:37:38.000Z
+published: 2026-11-05T04:37:38.000Z
 Connections:
   - "[[Zhentarim]]"
   - Thornton
@@ -20,3 +20,5 @@ Connections:
 # Details
 
 The provider of the Miners Exchange. A member of the group the [[Zhentarim]]
+
+Killed in the attack of [[Cryovain]]

@@ -14,7 +14,7 @@ Connections:
 
 # Connections
 
-- [[Wiki/People/Phandalin/Gary.md|Gary]]
+- [[Wiki/Creatures/Gary.md|Gary]]
 - [[Wiki/Organizations/Lords' Alliance.md|Lords' Alliance]]
 - [[Wiki/Organizations/Redbrands.md|Redbrands]]
 - [[Wiki/People/Phandalin/Sildar.md|Sildar]]

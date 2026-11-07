@@ -3,12 +3,13 @@ publish: true
 aliases:
   - Ben Dover
 created: 2025-05-17T19:45:19.000Z
-modified: 2026-06-26T23:16:07.175Z
-published: 2026-06-26T23:16:07.175Z
+modified: 2026-11-05T03:32:29.000Z
+published: 2026-11-05T03:32:29.000Z
 Connections:
   - "[[Wedding Party]]"
   - "[[Thundertree]]"
   - "[[Cervidae]]"
+  - "[[Kossuth]]"
 ---
 
 # Connections
@@ -17,6 +18,7 @@ Connections:
 - [[Wiki/People/Party/Caldrik.md|Caldrik]]
 - [[Wiki/Organizations/Cervidae.md|Cervidae]]
 - [[Wiki/People/Doe Connections/Eileen.md|Eileen]]
+- [[Wiki/Lore/Gods/Kossuth.md|Kossuth]]
 - [[Wiki/People/Doe Connections/Moose.md|Moose]]
 - [[Wiki/People/Party/Morgan.md|Morgan]]
 - [[Wiki/People/Doe Connections/Rhydoth.md|Rhydoth]]
