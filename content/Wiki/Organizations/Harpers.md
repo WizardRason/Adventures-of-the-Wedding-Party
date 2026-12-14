@@ -9,7 +9,6 @@ Connections:
 ---
 
 # Connections
-
 - [[Wiki/People/Party/Morgan.md|Morgan]]
 - [[Wiki/People/Phandalin/Sister Garaele.md|Sister Garaele]]
 

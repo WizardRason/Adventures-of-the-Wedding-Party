@@ -11,7 +11,5 @@ Collected: true
 ---
 
 # Premise
-
 [[Lyriana]] told [[Wedelia]] to take Pompom to learn the history and trials of his kind. The Silken Sanctuary is located deep in Neverwinter Wood. She will supply a guide to lead the way to the sanctuary
-
 # Notes

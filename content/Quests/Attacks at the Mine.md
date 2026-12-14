@@ -11,7 +11,5 @@ Collected: true
 ---
 
 # Premise
-
 [[Gundren]] has been having some trouble with attacks happening at his new mine in the mountains surrounding [[Phandalin]]
-
 # Notes

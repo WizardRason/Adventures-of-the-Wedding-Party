@@ -13,6 +13,5 @@ Collected: true
 # Premise
 
 # Notes
-
 Offered by Sister Garaele, for 3 health potions
 Go to the banshee Agatha and ask about the location of the spell book of [[Bogentle]]

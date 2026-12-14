@@ -8,12 +8,9 @@ Connections:
 ---
 
 # Connections
-
 - [[Wiki/Lore/People/Nasher.md|Nasher]]
 - [[Wiki/People/Party/Valerian.md|Valerian]]
 
 # Details
-
 # Details
-
 The previous ruling family of [[Neverwinter]]

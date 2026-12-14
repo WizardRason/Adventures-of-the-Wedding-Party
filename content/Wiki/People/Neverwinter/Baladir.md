@@ -10,9 +10,7 @@ Connections:
 ---
 
 # Connections
-
 - [[Wiki/People/Neverwinter/Victor.md|Victor]]
 
 # Details
-
 [[Caldrik]] made a deal with [[Baladir]] to sing his praises in exchange for information on [[Victor]] and his vault

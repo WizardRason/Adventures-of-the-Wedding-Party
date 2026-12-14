@@ -9,7 +9,6 @@ Connections:
 ---
 
 # Connections
-
 - [[Wiki/People/Phandalin/Iarno.md|Iarno]]
 - [[Wiki/People/Phandalin/Sildar.md|Sildar]]
 

@@ -10,9 +10,7 @@ Connections:
 ---
 
 # Connections
-
 - [[Wiki/People/Neverwinter/Baladir.md|Baladir]]
 
 # Details
-
 Leader of a pickpocket organization in [[Neverwinter]]. The [[Lords' Alliance]] wants to steal from his vault

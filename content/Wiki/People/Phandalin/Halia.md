@@ -13,12 +13,10 @@ Connections:
 ---
 
 # Connections
-
 - [[Wiki/People/Phandalin/Gundren.md|Gundren]]
 - [[Wiki/Organizations/Zhentarim.md|Zhentarim]]
 
 # Details
-
-The provider of the Miners Exchange. A member of the group the [[Zhentarim]]
+The provider of the Miners Exchange. A member of the group the [[Zhentarim]] 
 
 Killed in the attack of [[Cryovain]]

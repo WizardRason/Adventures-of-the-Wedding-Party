@@ -8,10 +8,8 @@ Connections:
 ---
 
 # Connections
-
 - [[Wiki/Lore/People/Bogentle.md|Bogentle]]
 - [[Wiki/Lore/Gods/Luxon.md|Luxon]]
 
 # Details
-
-an ancient magic tied to time and space. The [[Harpers]] are looking into more information related to it.
+an ancient magic tied to time and space. The [[Harpers]] are looking into more information related to it. 

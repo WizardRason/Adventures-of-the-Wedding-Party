@@ -1,16 +1,16 @@
 ---
 publish: true
+aliases:
+  - Fire Lord
 created: 2026-05-02T22:30:24.000Z
-modified: 2026-11-05T03:32:19.000Z
-published: 2026-11-05T03:32:19.000Z
-aliases: []
+modified: 2026-12-13T19:45:20.030Z
+published: 2026-12-13T19:45:20.030Z
 Connections:
   - gods
   - "[[Kossuth]]"
 ---
 
 # Connections
-
 - [[Wiki/Lore/Gods/Abbathor.md|Abbathor]]
 - [[Wiki/People/Party/Doe.md|Doe]]
 - [[Wiki/Lore/Gods/Helm.md|Helm]]

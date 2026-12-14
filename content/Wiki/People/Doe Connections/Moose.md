@@ -9,7 +9,6 @@ Connections:
 ---
 
 # Connections
-
 - [[Wiki/People/Doe Connections/Buck.md|Buck]]
 - [[Wiki/Organizations/Cervidae.md|Cervidae]]
 - [[Wiki/People/Party/Doe.md|Doe]]

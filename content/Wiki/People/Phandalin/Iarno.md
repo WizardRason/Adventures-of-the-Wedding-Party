@@ -13,12 +13,10 @@ Connections:
 ---
 
 # Connections
-
 - [[Wiki/Creatures/Gary.md|Gary]]
 - [[Wiki/Organizations/Lords' Alliance.md|Lords' Alliance]]
 - [[Wiki/Organizations/Redbrands.md|Redbrands]]
 - [[Wiki/People/Phandalin/Sildar.md|Sildar]]
 
 # Details
-
-A wizard, and his symbol was on the [[Redbrands]] skeletons. Was sent to [[Phandalin]] to set up a government and instead manipulated things to his advantage.
+A wizard, and his symbol was on the [[Redbrands]] skeletons. Was sent to [[Phandalin]] to set up a government and instead manipulated things to his advantage. 

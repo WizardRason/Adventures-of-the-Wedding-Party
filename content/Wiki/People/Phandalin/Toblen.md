@@ -10,11 +10,9 @@ Connections:
 ---
 
 # Connections
-
 - [[Wiki/People/Phandalin/Pip.md|Pip]]
 - [[Wiki/People/Phandalin/Trilena.md|Trilena]]
 
 # Details
-
 Bartender at the Stonehill Inn
 He has a scar over one eye, and it's a little lazy

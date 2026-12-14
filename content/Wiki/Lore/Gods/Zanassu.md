@@ -11,7 +11,6 @@ Connections:
 ---
 
 # Connections
-
 - [[Wiki/Lore/Gods/Abbathor.md|Abbathor]]
 - [[Wiki/Lore/Gods/Helm.md|Helm]]
 - [[Wiki/Lore/Gods/Kossuth.md|Kossuth]]
@@ -24,5 +23,4 @@ Connections:
 - [[Wiki/Lore/Gods/Talos.md|Talos]]
 
 # Details
-
-The first creation of [[Lolth]]. Was once beautiful, but cursed for the actions
+The first creation of [[Lolth]]. Was once beautiful, but cursed for the actions 

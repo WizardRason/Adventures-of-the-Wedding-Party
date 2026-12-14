@@ -10,11 +10,9 @@ Connections:
 ---
 
 # Connections
-
 - [[Wiki/People/Phandalin/Pip.md|Pip]]
 - [[Wiki/People/Phandalin/Toblen.md|Toblen]]
 
 # Details
-
 Mother of the Stonehill family
 Killed by the dragon [[Cryovain]]

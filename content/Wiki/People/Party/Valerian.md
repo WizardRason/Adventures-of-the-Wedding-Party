@@ -11,7 +11,6 @@ Connections:
 ---
 
 # Connections
-
 - [[Wiki/Lore/People/Alagondar.md|Alagondar]]
 - [[Wiki/People/Party/Caldrik.md|Caldrik]]
 - [[Wiki/People/Party/Doe.md|Doe]]
@@ -24,6 +23,5 @@ Connections:
 - [[Wiki/People/Party/Wedelia.md|Wedelia]]
 
 # Details
-
-Came from a noble family in Waterdeep.
+Came from a noble family in Waterdeep. 
 Is actually the legitimate heir of the [[Alagondar]] royal line of [[Neverwinter]]

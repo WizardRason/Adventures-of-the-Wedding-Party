@@ -11,7 +11,6 @@ Connections:
 ---
 
 # Connections
-
 - [[Wiki/People/Party/Doe.md|Doe]]
 - [[Wiki/People/Party/Morgan.md|Morgan]]
 - [[Wiki/People/Doe Connections/Rhydoth.md|Rhydoth]]
@@ -19,5 +18,4 @@ Connections:
 - [[Wiki/Organizations/UPMC.md|UPMC]]
 
 # Details
-
 Her [[UPMC]] mask is in the shape of an owl surrounded by flames

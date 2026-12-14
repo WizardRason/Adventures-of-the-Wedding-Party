@@ -11,10 +11,8 @@ Connections:
 ---
 
 # Connections
-
 - [[Wiki/People/Phandalin/Iarno.md|Iarno]]
 - [[Wiki/Organizations/Lords' Alliance.md|Lords' Alliance]]
 
 # Details
-
-Member of the [[Lords' Alliance]].
+Member of the [[Lords' Alliance]]. 

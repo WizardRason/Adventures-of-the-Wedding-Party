@@ -12,14 +12,12 @@ Connections:
 ---
 
 # Connections
-
 - [[Wiki/People/Phandalin/Halia.md|Halia]]
 - [[Wiki/People/Phandalin/Nundrow.md|Nundrow]]
 - [[Wiki/People/Phandalin/Tharden.md|Tharden]]
 - [[Wiki/Organizations/Zhentarim.md|Zhentarim]]
 
 # Details
-
 A standard dwarf, with lots of gold jewelry and a tattoo on his right arm. When found in [[Session 01 (2025-02-15)]] in the goblin cave, his clothes were ripped.
 
 Was once a member of the notorious group the [[Zhentarim]], but left that life behind long ago. Though sometimes the past comes knocking

@@ -11,7 +11,6 @@ Connections:
 ---
 
 # Connections
-
 - [[Wiki/People/Party/Caldrik.md|Caldrik]]
 - [[Wiki/People/Party/Doe.md|Doe]]
 - [[Wiki/People/Vinmyr/Elliot Dhirax.md|Elliot Dhirax]]
@@ -24,3 +23,4 @@ Connections:
 - [[Wiki/People/Party/Wedelia.md|Wedelia]]
 
 # Details
+

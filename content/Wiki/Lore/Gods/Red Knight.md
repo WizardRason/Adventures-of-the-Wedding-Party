@@ -10,7 +10,6 @@ Connections:
 ---
 
 # Connections
-
 - [[Wiki/Lore/Gods/Abbathor.md|Abbathor]]
 - [[Wiki/Lore/Gods/Helm.md|Helm]]
 - [[Wiki/Lore/Gods/Kossuth.md|Kossuth]]
@@ -22,13 +21,12 @@ Connections:
 - [[Wiki/Lore/Gods/Zanassu.md|Zanassu]]
 
 # Details
-
-The deity of [[Valerian]].
+The deity of [[Valerian]]. 
 
 An exarch of Tempest, the god of war
 Might have a romantic relation with Torment
 Blood red armor in eyes like stars
 Calm and logical, disliking the fickle, loves a good joke
-Clergy follow the teaching of Tempest
+Clergy follow the teaching of Tempest 
 There is a chess tournament called the Queens Gambit
 She tells no one her real name

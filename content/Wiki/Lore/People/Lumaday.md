@@ -9,10 +9,8 @@ Connections:
 ---
 
 # Connections
-
 - [[Wiki/Lore/Gods/Luxon.md|Luxon]]
 - [[Wiki/People/Party/Vinmyr.md|Vinmyr]]
 
 # Details
-
 A Drow house that was wiped out. The house of [[Vinmyr]]

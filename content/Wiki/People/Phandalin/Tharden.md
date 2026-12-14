@@ -10,10 +10,8 @@ Connections:
 ---
 
 # Connections
-
 - [[Wiki/People/Phandalin/Gundren.md|Gundren]]
 - [[Wiki/People/Phandalin/Nundrow.md|Nundrow]]
 
 # Details
-
 The more talkative of [[Gundren]]'s brothers. Also brother of [[Nundrow]]

@@ -10,7 +10,6 @@ Connections:
 ---
 
 # Connections
-
 - [[Wiki/Lore/Gods/Abbathor.md|Abbathor]]
 - [[Wiki/Lore/Gods/Helm.md|Helm]]
 - [[Wiki/Lore/Gods/Kossuth.md|Kossuth]]

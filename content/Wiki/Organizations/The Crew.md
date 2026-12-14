@@ -9,13 +9,10 @@ Connections:
 ---
 
 # Connections
-
 - [[Wiki/People/Party/Wedelia.md|Wedelia]]
 
 # Details
-
 ## Membership
-
 •	Captain
 •	First Mate
 •	Lookout

@@ -13,7 +13,6 @@ Connections:
 ---
 
 # Connections
-
 - [[Wiki/People/Doe Connections/Buck.md|Buck]]
 - [[Wiki/People/Party/Caldrik.md|Caldrik]]
 - [[Wiki/Organizations/Cervidae.md|Cervidae]]
@@ -31,8 +30,7 @@ Connections:
 - [[Wiki/People/Party/Wedelia.md|Wedelia]]
 
 # Details
-
-Father was a mason, and wanted him to go into the family business.
+Father was a mason, and wanted him to go into the family business. 
 
 Believes the eruption at [[Thundertree]] happened 7 years before, when the volcano erupted 40 years before
 

@@ -9,7 +9,6 @@ Connections:
 ---
 
 # Connections
-
 - [[Wiki/People/Party/Morgan.md|Morgan]]
 - [[Wiki/Lore/Gods/Savras.md|Savras]]
 

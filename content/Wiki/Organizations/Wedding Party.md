@@ -10,7 +10,6 @@ Connections:
 ---
 
 # Connections
-
 - [[Wiki/People/Party/Caldrik.md|Caldrik]]
 - [[Wiki/People/Party/Doe.md|Doe]]
 - [[Wiki/People/Party/Morgan.md|Morgan]]
@@ -20,9 +19,7 @@ Connections:
 - [[Wiki/People/Party/Wedelia.md|Wedelia]]
 
 # Details
-
 ## Members
-
 [[Morgan]]
 [[Caldrik]]
 [[Valerian]]
@@ -32,11 +29,10 @@ Connections:
 
 Previous Members
 
+
 Temporary Members
 [[Riberta]]
 
 ## Initial Premise
-
 ### The Party
-
-The group was hired by [[Sildar]] and [[Gundren]] to escort materials and equipment for a mine being set up in [[Phandalin]].
+The group was hired by [[Sildar]] and [[Gundren]] to escort materials and equipment for a mine being set up in [[Phandalin]]. 

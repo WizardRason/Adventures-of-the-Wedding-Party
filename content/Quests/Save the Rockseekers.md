@@ -11,9 +11,6 @@ Collected: true
 ---
 
 # Premise
-
-The brothers of [[Gundren]] were kidnapped by [[Halia]] in an attempt to influence the election in [[Phandalin]]. We were asked to help them to reduce the [[Zhentarim]] influence on the election.
-
+The brothers of [[Gundren]] were kidnapped by [[Halia]] in an attempt to influence the election in [[Phandalin]]. We were asked to help them to reduce the [[Zhentarim]] influence on the election. 
 # Notes
-
-Received sending stones from the Rockseeker brothers [[Tharden]] and [[Nundrow]] as thanks for saving them. While at the mysterious ruins, they seem ready for exploration.
+Received sending stones from the Rockseeker brothers [[Tharden]] and [[Nundrow]] as thanks for saving them. While at the mysterious ruins, they seem ready for exploration. 

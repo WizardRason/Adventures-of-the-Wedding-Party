@@ -9,10 +9,8 @@ Connections:
 ---
 
 # Connections
-
 - [[Wiki/Lore/People/Alagondar.md|Alagondar]]
 - [[Wiki/People/Party/Valerian.md|Valerian]]
 
 # Details
-
 A previous king of [[Neverwinter]]. Often considered larger than life and a true king.

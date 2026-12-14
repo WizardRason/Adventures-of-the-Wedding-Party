@@ -12,7 +12,6 @@ Connections:
 ---
 
 # Connections
-
 - [[Wiki/Lore/Gods/Abbathor.md|Abbathor]]
 - [[Wiki/Lore/Gods/Helm.md|Helm]]
 - [[Wiki/Lore/Gods/Kossuth.md|Kossuth]]
@@ -25,5 +24,4 @@ Connections:
 - [[Wiki/Lore/Gods/Zanassu.md|Zanassu]]
 
 # Details
-
-The Drow spider goddess
+The Drow spider goddess 

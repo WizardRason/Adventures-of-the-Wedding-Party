@@ -9,3 +9,4 @@ Quest-Giver: "[[Sister Garaele]]"
 Location: "[[Phandalin]]"
 Reward: Various Influence
 ---
+

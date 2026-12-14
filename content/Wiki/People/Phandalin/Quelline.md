@@ -9,10 +9,8 @@ Connections:
 ---
 
 # Connections
-
 - [[Wiki/People/Phandalin/Carp.md|Carp]]
 - [[Wiki/People/Phandalin/Tobias.md|Tobias]]
 
 # Details
-
 A purple haired halfling of [[Phandalin]]. She has similar features to [[Wedelia]]

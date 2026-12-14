@@ -12,7 +12,6 @@ Connections:
 ---
 
 # Connections
-
 - [[Wiki/People/Party/Caldrik.md|Caldrik]]
 - [[Wiki/People/Party/Doe.md|Doe]]
 - [[Wiki/People/Party/Morgan.md|Morgan]]
@@ -23,5 +22,4 @@ Connections:
 - [[Wiki/Organizations/Wedding Party.md|Wedding Party]]
 
 # Details
-
 Childhood friend of [[Caldrik]]

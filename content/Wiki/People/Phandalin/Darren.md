@@ -11,10 +11,8 @@ Connections:
 ---
 
 # Connections
-
 - [[Wiki/Organizations/Order of the Gauntlet.md|Order of the Gauntlet]]
 
 # Details
-
 Owner of another farm in [[Phandalin]]
 Worships the god [[Helm]] and is a member of the [[Order of the Gauntlet]]

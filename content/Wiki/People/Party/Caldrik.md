@@ -10,7 +10,6 @@ Connections:
 ---
 
 # Connections
-
 - [[Wiki/People/Party/Doe.md|Doe]]
 - [[Wiki/People/Party/Morgan.md|Morgan]]
 - [[Wiki/Places/Neverwinter.md|Neverwinter]]
@@ -20,8 +19,8 @@ Connections:
 - [[Wiki/Organizations/Wedding Party.md|Wedding Party]]
 - [[Wiki/People/Party/Wedelia.md|Wedelia]]
 
+
 # Details
+Father named Cyran, left his journal to [[Caldrik]], which is now his spell book. Used a spell to summon his familiar. 
 
-Father named Cyran, left his journal to [[Caldrik]], which is now his spell book. Used a spell to summon his familiar.
-
-He knows the last mission his father went on, and there was only one survivor. There was a huge storm that came from nowhere. Not much else is known.
+He knows the last mission his father went on, and there was only one survivor. There was a huge storm that came from nowhere. Not much else is known. 

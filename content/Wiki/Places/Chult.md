@@ -8,9 +8,7 @@ Connections:
 ---
 
 # Connections
-
 - [[Wiki/People/Misc/Riberta.md|Riberta]]
 
 # Details
-
-A peninsula with varied species, and even has dinosaurs.
+A peninsula with varied species, and even has dinosaurs. 

@@ -1,8 +1,8 @@
 ---
 publish: true
 created: 2025-05-17T19:45:54.000Z
-modified: 2026-11-05T03:32:05.000Z
-published: 2026-11-05T03:32:05.000Z
+modified: 2026-12-13T21:29:38.282Z
+published: 2026-12-13T21:29:38.282Z
 aliases: []
 Connections:
   - "[[Wedding Party]]"
@@ -13,7 +13,6 @@ Connections:
 ---
 
 # Connections
-
 - [[Wiki/People/Party/Caldrik.md|Caldrik]]
 - [[Wiki/Places/Conyberry.md|Conyberry]]
 - [[Wiki/People/Party/Doe.md|Doe]]
@@ -29,7 +28,8 @@ Connections:
 - [[Wiki/People/Party/Wedelia.md|Wedelia]]
 
 # Details
-
 Member of the medical group [[UPMC]]
 
 Made a watcher of the [[Harpers]] by the senior member [[Sister Garaele]]
+
+[[Savras]] has shown her many visions of the future

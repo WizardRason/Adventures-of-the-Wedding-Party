@@ -10,10 +10,8 @@ Connections:
 ---
 
 # Connections
-
 - [[Wiki/People/Phandalin/Gundren.md|Gundren]]
 - [[Wiki/People/Phandalin/Tharden.md|Tharden]]
 
 # Details
-
 The more untrusting brother of [[Gundren]].  Also brother of [[Tharden]]

@@ -10,7 +10,6 @@ Connections:
 ---
 
 # Connections
-
 - [[Wiki/People/Phandalin/Harbin.md|Harbin]]
 - [[Wiki/People/Phandalin/Iarno.md|Iarno]]
 - [[Wiki/Places/Phandalin.md|Phandalin]]

@@ -9,7 +9,6 @@ Connections:
 ---
 
 # Connections
-
 - [[Wiki/Lore/Gods/Abbathor.md|Abbathor]]
 - [[Wiki/Lore/Gods/Kossuth.md|Kossuth]]
 - [[Wiki/Lore/Gods/Lolth.md|Lolth]]
@@ -20,5 +19,4 @@ Connections:
 - [[Wiki/Lore/Gods/Zanassu.md|Zanassu]]
 
 # Details
-
 The patron god of paladins

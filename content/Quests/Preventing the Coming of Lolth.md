@@ -11,7 +11,5 @@ Collected: false
 ---
 
 # Premise
-
 [[Zanassu]] tells of [[Lolth]] trying to come to the material plane during the Prime Conjunction. This will lead to chaos on the plane. It should be attempted to be stopped.
-
 # Notes

@@ -10,7 +10,6 @@ Connections:
 ---
 
 # Connections
-
 - [[Wiki/People/Party/Caldrik.md|Caldrik]]
 - [[Wiki/Places/Chult.md|Chult]]
 - [[Wiki/People/Party/Doe.md|Doe]]
@@ -21,5 +20,4 @@ Connections:
 - [[Wiki/People/Party/Wedelia.md|Wedelia]]
 
 # Details
-
 A frog person we met in the Mere of Dead Men. Travels along with a horse sized fly named Buzzy and a chowinga named Buddy

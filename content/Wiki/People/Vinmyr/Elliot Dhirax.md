@@ -9,9 +9,7 @@ Connections:
 ---
 
 # Connections
-
 - [[Wiki/People/Party/Vinmyr.md|Vinmyr]]
 
 # Details
-
 The wizard who looked after [[Vinmyr]] while in the underdark. He was found in the Old Owl Well, captured by [[Iarno]]

@@ -10,10 +10,8 @@ Connections:
 ---
 
 # Connections
-
 - [[Wiki/People/Phandalin/Toblen.md|Toblen]]
 - [[Wiki/People/Phandalin/Trilena.md|Trilena]]
 
 # Details
-
 Child of the Stonehill family

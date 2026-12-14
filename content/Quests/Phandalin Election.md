@@ -11,9 +11,6 @@ Collected: true
 ---
 
 # Premise
-
-With Harbin fleeing [[Phandalin]], they need to have an election to get a new town master. The election will happen in seven days. There will be debates on the second, fourth, and sixth day.
-
+With Harbin fleeing [[Phandalin]], they need to have an election to get a new town master. The election will happen in seven days. There will be debates on the second, fourth, and sixth day. 
 # Notes
-
-We decide to go to [[Neverwinter]] to get help from the [[Lords' Alliance]].
+We decide to go to [[Neverwinter]] to get help from the [[Lords' Alliance]]. 

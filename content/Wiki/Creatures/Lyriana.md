@@ -10,11 +10,9 @@ Connections:
 ---
 
 # Connections
-
 - [[Wiki/People/Misc/Larissa.md|Larissa]]
 - [[Wiki/Lore/Gods/Lolth.md|Lolth]]
 - [[Wiki/Lore/Gods/Zanassu.md|Zanassu]]
 
 # Details
-
 The leader of the spiders of Axeholm

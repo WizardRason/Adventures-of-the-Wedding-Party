@@ -9,7 +9,6 @@ Connections:
 ---
 
 # Connections
-
 - [[Wiki/People/Phandalin/Darren.md|Darren]]
 
 # Details

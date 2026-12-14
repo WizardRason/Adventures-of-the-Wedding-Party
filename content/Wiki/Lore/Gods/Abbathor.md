@@ -9,7 +9,6 @@ Connections:
 ---
 
 # Connections
-
 - [[Wiki/Lore/Gods/Helm.md|Helm]]
 - [[Wiki/Lore/Gods/Kossuth.md|Kossuth]]
 - [[Wiki/Lore/Gods/Lolth.md|Lolth]]
@@ -20,7 +19,6 @@ Connections:
 - [[Wiki/Lore/Gods/Zanassu.md|Zanassu]]
 
 # Details
-
-An evil god of the Duergar. A god of greed who is often sacrificed to on solar eclipses.
+An evil god of the Duergar. A god of greed who is often sacrificed to on solar eclipses. 
 
 He also has spiraling ram horns

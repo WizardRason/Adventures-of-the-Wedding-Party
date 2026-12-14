@@ -9,7 +9,6 @@ Connections:
 # Connections
 
 # Details
-
 1. Lighthouse
 2. Logging Camp
 3. [[Wedelia]]'s Monestary

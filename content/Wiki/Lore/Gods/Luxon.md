@@ -11,7 +11,6 @@ Connections:
 ---
 
 # Connections
-
 - [[Wiki/Lore/Gods/Abbathor.md|Abbathor]]
 - [[Wiki/Lore/People/Bogentle.md|Bogentle]]
 - [[Wiki/Lore/Dunamancy.md|Dunamancy]]

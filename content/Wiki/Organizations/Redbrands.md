@@ -9,10 +9,8 @@ Connections:
 ---
 
 # Connections
-
 - [[Wiki/Creatures/Gary.md|Gary]]
 - [[Wiki/People/Phandalin/Iarno.md|Iarno]]
 
 # Details
-
 A group of thieves and mercenaries that had moved into [[Phandalin]] under the control of [[Iarno|Glassstaff]]

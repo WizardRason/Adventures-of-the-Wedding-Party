@@ -9,7 +9,6 @@ Connections:
 ---
 
 # Connections
-
 - [[Wiki/Organizations/Cervidae.md|Cervidae]]
 - [[Wiki/People/Party/Doe.md|Doe]]
 - [[Wiki/People/Doe Connections/Moose.md|Moose]]

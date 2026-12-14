@@ -14,7 +14,6 @@ Connections:
 ---
 
 # Connections
-
 - [[Wiki/Lore/Gods/Abbathor.md|Abbathor]]
 - [[Wiki/Places/Conyberry.md|Conyberry]]
 - [[Wiki/Lore/Gods/Helm.md|Helm]]

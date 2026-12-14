@@ -9,10 +9,8 @@ Connections:
 ---
 
 # Connections
-
 - [[Wiki/Organizations/Harpers.md|Harpers]]
 - [[Wiki/People/Party/Morgan.md|Morgan]]
 
 # Details
-
 A cleric of the goddess of luck. Also a member of the secretive group the [[Harpers]]

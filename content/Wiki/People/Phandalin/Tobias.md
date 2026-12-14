@@ -10,7 +10,6 @@ Connections:
 ---
 
 # Connections
-
 - [[Wiki/People/Phandalin/Carp.md|Carp]]
 - [[Wiki/People/Phandalin/Quelline.md|Quelline]]
 
